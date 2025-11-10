@@ -1,0 +1,5 @@
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="fe604406-ac2d-3262-8f62-42d9e8158bcc")}catch(e){}}();
+define(["exports","./c_core_notify","./c_init_data_debug_panel","./c_core_i18n","react-dom","react","./c_watermarking_utils_getImageDefaultSizes","./c_memoize-one","./e_core_exception","./c_src_sink_index","./c_browser_browser_detection","./c_lodash-es_lodash","./c_spectrum_util_uuid_generator","metaserver/static/js/langpack","./c_client_factory_api_v2"],(function(e,t,c,s,i,r,o,n,_,a,d,l,u,f,m){"use strict";e.ensureCookiesAreEnabled=function(){return!!c.Cookies.are_enabled()||(window===window.top&&t.require_css("/static/metaserver/static/css/notify-vflPup1uz.css").then((()=>{t.Notify.error(s.intl.formatMessage({id:"G39vbK",defaultMessage:"Unable to access strictly necessary cookies. The website might not function correctly."}))})),!1)}}));
+//# sourceMappingURL=c_edison_cookies_check.js-vflRZWtDn.map
+
+//# debugId=fe604406-ac2d-3262-8f62-42d9e8158bcc
